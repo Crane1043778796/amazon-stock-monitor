@@ -33,7 +33,7 @@
 确保已安装 Python 3.x，然后运行：
 ```bash
 pip install -r requirements.txt
-
+```
 ### 2. 运行脚本
 ```bash
 python checkstock.py
