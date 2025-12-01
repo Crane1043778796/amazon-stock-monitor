@@ -1,0 +1,19 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略打包生成的文件夹
+build/
+dist/
+*.spec
+
+# ⚠️ 忽略配置文件 (包含敏感信息)
+config.json
+
+# 忽略日志文件
+*.txt
+*.log
+
+# 忽略虚拟环境 (如果有)
+venv/
+env/
